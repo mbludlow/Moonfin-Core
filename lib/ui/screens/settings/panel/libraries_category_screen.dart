@@ -171,6 +171,12 @@ class _LibrariesCategoryScreen extends StatelessWidget {
                 icon: Icons.title,
                 onChanged: _pushPersonalizationSync,
               ),
+              SwitchPreferenceTile(
+                preference: UserPreferences.showAlphabeticalFilters,
+                title: l10n.showAlphabeticalFilters,
+                icon: Icons.sort_by_alpha,
+                onChanged: _pushPersonalizationSync,
+              ),
               EnumPreferenceTile<OriginalTitleDisplay>(
                 key: const ValueKey('pref_library_original_title_mode'),
                 preference: UserPreferences.libraryOriginalTitleMode,

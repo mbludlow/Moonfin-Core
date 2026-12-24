@@ -666,6 +666,7 @@ class UserPreferences extends ChangeNotifier {
     'pref_screensaver_timeout',
     'pref_seerr_rows_sort_by',
     'pref_seerr_rows_sort_order',
+    'pref_show_alphabetical_filters',
     'pref_sleep_after_idle',
     'pref_studios_row_selected_ids',
     'pref_studios_row_sort_by',

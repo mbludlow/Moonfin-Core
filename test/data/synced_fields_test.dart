@@ -321,6 +321,7 @@ void main() {
     'seerrRowsSortOrder',
     'showBookDiscoverTab',
     'bookFoldersAsSeries',
+    'showAlphabeticalFilters',
     'showChapterMarkers',
     'showDescriptionOnPause',
     'showDownloadsButton',

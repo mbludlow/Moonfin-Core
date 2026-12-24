@@ -1486,6 +1486,11 @@ List<_SettingsSearchEntry> _buildSettingsSearchIndex({
       keywords: ['card text', 'names'],
     ),
     libraries.leaf(
+      'pref_show_alphabetical_filters',
+      l10n.showAlphabeticalFilters,
+      keywords: ['alphabet', 'letters', 'a-z', 'jump bar'],
+    ),
+    libraries.leaf(
       'pref_library_original_title_mode',
       l10n.showOriginalTitle,
       subtitle: l10n.showOriginalTitleLibraryDescription,

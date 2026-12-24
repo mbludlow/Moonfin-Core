@@ -458,6 +458,7 @@ final List<SyncedField> syncedFields = <SyncedField>[
   SyncedField('showLoadingAnimationText', UserPreferences.showLoadingAnimationText, SyncCodec.boolean),
   SyncedField('showMediaDetailsOnLibraryPage', UserPreferences.showMediaDetailsOnLibraryPage, SyncCodec.boolean),
   SyncedField('libraryCardTitles', UserPreferences.libraryCardTitles, SyncCodec.boolean),
+  SyncedField('showAlphabeticalFilters', UserPreferences.showAlphabeticalFilters, SyncCodec.boolean),
   SyncedField('showSeerrAvailabilityBadges', UserPreferences.showSeerrAvailabilityBadges, SyncCodec.boolean),
   SyncedField('seerrBadgeStyle', UserPreferences.seerrBadgeStyle, SyncCodec.enumName, enumValues: prefs.SeerrBadgeStyle.values),
   SyncedField('showSeerrButton', UserPreferences.showSeerrButton, SyncCodec.boolean),
